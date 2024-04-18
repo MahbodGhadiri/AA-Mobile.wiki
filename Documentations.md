@@ -1,5 +1,3 @@
-# Documents
-
 ## General Idea
 The project is currently made up of two main modules. The ```aa.android``` module and the ```aa.engine``` module. 
 
@@ -19,5 +17,17 @@ Engine is made up of three main functions.
 1. ```play()```: creates scheduled timer that runs ```jobs``` at fixed time intervals.
 2. ```stop()```: stops the timer and clears the level.
 3. ```getContext()```: returns current context of the engine.
+
+### aa.engine.config.Config
+Static object that stores shared state of the entire game, with their corresponding setters and getters.
+
+### aa.engine.jobs
+
+### aa.engine.level
+
+### aa.engine.helpers
+
+### aa.engine.elements
+
 
 ## aa.android
