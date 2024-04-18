@@ -21,13 +21,13 @@ Engine is made up of three main functions.
 ### aa.engine.config.Config
 Static object that stores shared state of the entire game, with their corresponding setters and getters.
 
-### [aa.engine.jobs](../jobs)
+### [aa.engine.jobs](jobs)
 
-### [aa.engine.level](../levels)
+### [aa.engine.level](levels)
 
-### [aa.engine.helpers](../helpers)
+### [aa.engine.helpers](helpers)
 
-### [aa.engine.elements](../elements)
+### [aa.engine.elements](elements)
 
 
 ## aa.android
