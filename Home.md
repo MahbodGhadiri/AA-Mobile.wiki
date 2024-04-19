@@ -23,6 +23,15 @@ Static object that stores shared state of the entire game, with their correspond
 
 ### [aa.engine.jobs](jobs)
 
+## aa.engine.jobs
+If you've ever developed a game, you probably know that almost all games work the same way: they redraw the entire screen on every frame. That's exactly what we're doing here. On each frame, we call a bunch of functions to move, edit, or remove elements on the screen. This is what the `JobManager` does. By convention, we call each of these functions a `Job`.
+
+All jobs are managed by `JobManager`. let me give you an example: 
+
+When you shoot a ball, it moves towards a larger ball in the center. We'll call this the APPROACHING ball. The APPROACHING ball should move closer to the target ball on each frame (until it reach's the large ball right?!). To achieve this, we call a function (or job) that's responsible for moving the ball a few pixels closer on each frame.
+
+So, again, All jobs are managed by the `JobManager`. This means that on every tick (think of a tick as each time the screen redraws), the `JobManager` calls all the registered jobs. This way, all jobs are executed with each engine update.
+
 ### [aa.engine.level](levels)
 
 ### [aa.engine.helpers](helpers)
