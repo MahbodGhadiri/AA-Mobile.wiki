@@ -30,6 +30,18 @@ When you shoot a ball, it moves towards a larger ball in the center. We'll call 
 
 So, again, All jobs are managed by the `JobManager`. This means that on every tick (think of a tick as each time the screen redraws), the `JobManager` calls all the registered jobs. This way, all jobs are executed with each engine update.
 
+
+### aa.engine.jobs.Critical
+Critical jobs, as the name implies, are essential for our application to function properly. Here are some examples:
+
+1. CollisionJob: This critical job checks for collisions between balls. If a collision is detected, the engine must stop.
+2. MoveUpJob: As mentioned earlier, this job moves the "approaching balls" upwards. 
+3. OrbitJob: This job handles the movement of orbiting balls on each engine tick.
+
+There are some more Critical jobs like: `SpawnJob`, `WinJob` and more.
+
+### aa.engine.jobs.Optional
+
 ### [aa.engine.level](levels)
 
 ### [aa.engine.helpers](helpers)
