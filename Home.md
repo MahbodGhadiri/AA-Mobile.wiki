@@ -38,9 +38,13 @@ Critical jobs, as the name implies, are essential for our application to functio
 2. MoveUpJob: As mentioned earlier, this job moves the "approaching balls" upwards. 
 3. OrbitJob: This job handles the movement of orbiting balls on each engine tick.
 
-There are some more Critical jobs like: `SpawnJob`, `WinJob` and more.
+There are some more Critical jobs like: `SpawnJob`, `WinJob`.
 
 ### aa.engine.jobs.Optional
+Leveraging the `JobManager` to handle functionalities streamlines development and allows for complex behavior without extensive coding. This approach is particularly well-suited for implementing optional features that enhance the user experience.
+
+For instance, `OptionalJobs` can be used to introduce creative elements into the application. Currently, one such job exists: it randomly changes the orbiting direction during gameplay, adding a layer of difficulty.
+
 
 ### [aa.engine.level](levels)
 
