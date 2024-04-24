@@ -23,12 +23,27 @@ Static object that stores shared state of the entire game, with their correspond
 
 ### [aa.engine.Jobs](jobs)
 
-
 ### [aa.engine.level](levels)
 
 ### [aa.engine.helpers](helpers)
 
-### [aa.engine.elements](elements)
+### [aa.engine.elements](engine-elements)
 
 
 ## aa.android
+
+### [aa.android.activities](activities)
+
+### [aa.android.elements](android-elements)
+
+### [aa.android.fragments](fragments)
+
+### [aa.android.receiver](receivers)
+
+### [aa.android.services](services)
+
+### [aa.android.sound](sound)
+
+### [aa.android.views](views)
+
+
