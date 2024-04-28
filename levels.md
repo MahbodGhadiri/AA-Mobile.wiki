@@ -3,12 +3,12 @@ our Levels section is a very important part of our game. The `LevelManager` clas
 ## aa.engine.LevelManager
 ### 1. Critical Job Setup:
 * The `setupCriticalJobs()` function initializes critical game jobs that directly impact gameplay. These include:
-  *   OrbitingJob: Manages orbiting behavior.
-  *   MoveUpJob: Handles upward movement.
-  *   SpawnJob: Controls spawning of game elements.
-  *   CollisionJob: Detects collisions.
-  *   WinJob: Determines win conditions.
-  *   OrbitDetectionJob: Detects orbiting events.
+  *   **OrbitingJob**: Manages orbiting behavior.
+  *   **MoveUpJob**: Handles upward movement.
+  *   **SpawnJob**: Controls spawning of game elements.
+  *   **CollisionJob**: Detects collisions.
+  *   **WinJob**: Determines win conditions.
+  *   **OrbitDetectionJob**: Detects orbiting events.
 
 ### 2. Optional Job Configuration:
 * The `setupOptionalJobs()` function allows customization by adding optional jobs specific to the current level. These jobs enhance gameplay or introduce unique mechanics.
