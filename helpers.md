@@ -19,3 +19,8 @@ The ExecutionContext class is initialized within the engine class when the appli
 1. Modify configurations or perform calculations at runtime.
 2. ExecutionContext allows runtime changes to various game elements.
 3. The engine class initializes ExecutionContext and makes it accessible to all jobs.
+
+
+
+### Introducing Position
+The Position class within the aa.engine.helpers package offers a way to represent a 2D location with separate X and Y coordinates. It provides methods to retrieve and modify these values.
